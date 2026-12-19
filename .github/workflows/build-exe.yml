@@ -1,1 +1,6 @@
 
+- name: Upload C3t-Windows-x64.exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: C3t-Windows-EXE
+          path: electron/dist/C3t-Windows-x64.exe
